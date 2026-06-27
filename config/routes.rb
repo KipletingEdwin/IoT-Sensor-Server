@@ -16,6 +16,6 @@ Rails.application.routes.draw do
   mount ActionCable.server => "/cable"
 
   # Expose the configuration control endpoint for the frontend dashboard
-  post "/api/simulation/interval", to: "simulation_config_controller#update_interval"
+  post "/api/simulation/interval", to: "simulation_config#update_interval"
 end
 
