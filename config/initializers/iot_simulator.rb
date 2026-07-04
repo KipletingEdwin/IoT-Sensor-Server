@@ -1,9 +1,4 @@
 
-# Academic Context: Embedded High-Throughput Simulation Engine
-# Spawns a dedicated, isolated native OS thread inside the application process.
-# This approach completely eliminates the network latency and memory overhead of
-# polling external background worker systems (like Redis and Sidekiq) during testing.
-
 # Globally accessible clock speed variable (can be adjusted dynamically at runtime)
 $simulation_interval = 0.25 # Default baseline matches 250ms
 
